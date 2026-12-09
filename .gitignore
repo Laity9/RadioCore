@@ -1,0 +1,16 @@
+# Build directories
+Build/
+Build-*/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.exe
+
+# Temporary files
+*.tmp
+*.log
+
+# Local environment
+.env
