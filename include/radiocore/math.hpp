@@ -74,7 +74,6 @@ namespace radiocore::math{
         return std::sin(px) / px;
     }
 
-    template <typename T>
     [[nodiscard]] inline double wrap_phase(double phases) noexcept{
         double wrapped = std::fmod(phases, two_pi<double>);
 
