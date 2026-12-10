@@ -1,6 +1,6 @@
 # Build directories
-Build/
-Build-*/
+build/
+build-*/
 
 # Compiled files
 *.o
